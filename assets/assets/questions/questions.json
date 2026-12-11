@@ -80,17 +80,6 @@
           "He crossed in 218 BC during the Second Punic War."
         ],
         [
-          "Which river was central to Egyptian civilisation?",
-          [
-            "Nile",
-            "Ganges",
-            "Yangtze",
-            "Tigris"
-          ],
-          0,
-          "The Nile's annual flood sustained farming along its valley."
-        ],
-        [
           "Who was the first emperor of unified China?",
           [
             "Kublai Khan",
@@ -311,17 +300,6 @@
           "Peisistratus seized power in Athens in the sixth century BCE."
         ],
         [
-          "Who was the Carthaginian general who crossed the Alps with elephants?",
-          [
-            "Hamilcar",
-            "Hasdrubal",
-            "Scipio",
-            "Hannibal"
-          ],
-          3,
-          "Hannibal invaded Italy in 218 BCE during the Second Punic War."
-        ],
-        [
           "Which Roman emperor issued an edict of toleration for Christians in 313 CE?",
           [
             "Constantine",
@@ -397,17 +375,6 @@
           ],
           1,
           "The Appian Way connected Rome with Capua and later Brundisium."
-        ],
-        [
-          "Which Greek city-state was known for its rigorous military training?",
-          [
-            "Sparta",
-            "Argos",
-            "Athens",
-            "Thebes"
-          ],
-          0,
-          "Spartan boys entered the agoge at around age seven."
         ],
         [
           "Which ancient wonder stood at Halicarnassus?",
@@ -562,6 +529,61 @@
           ],
           3,
           "Trajan's forum was completed around 112 CE."
+        ],
+        [
+          "Which Athenian statesman led the city during its 'Golden Age' and began the Parthenon?",
+          [
+            "Solon",
+            "Themistocles",
+            "Pericles",
+            "Cleisthenes"
+          ],
+          2,
+          "Pericles dominated Athenian politics c. 461–429 BCE and sponsored the Acropolis building programme."
+        ],
+        [
+          "Which Indian emperor converted to Buddhism after the bloody Kalinga war?",
+          [
+            "Ashoka",
+            "Kanishka",
+            "Harsha",
+            "Chandragupta"
+          ],
+          0,
+          "Ashoka renounced conquest after Kalinga (c. 261 BCE) and spread Buddhist edicts across his empire."
+        ],
+        [
+          "The Rosetta Stone helped decipher hieroglyphs because it repeated a decree in hieroglyphs, Demotic and which language?",
+          [
+            "Latin",
+            "Aramaic",
+            "Ancient Greek",
+            "Coptic"
+          ],
+          2,
+          "The Greek text could be read, giving scholars like Champollion a key to the other two scripts."
+        ],
+        [
+          "Which Roman general and dictator was assassinated on the Ides of March, 44 BCE?",
+          [
+            "Julius Caesar",
+            "Pompey",
+            "Sulla",
+            "Mark Antony"
+          ],
+          0,
+          "Caesar was stabbed by senators led by Brutus and Cassius."
+        ],
+        [
+          "Which Persian king was defeated by the Greeks at Marathon in 490 BCE?",
+          [
+            "Darius I",
+            "Xerxes I",
+            "Cambyses II",
+            "Cyrus the Great"
+          ],
+          0,
+          "The invasion was sent by Darius I; his son Xerxes led the later invasion of 480 BCE."
         ]
       ],
       "Medieval History": [
@@ -632,17 +654,6 @@
           "Mehmed II's conquest ended the Byzantine Empire."
         ],
         [
-          "In what year did William of Normandy win the Battle of Hastings?",
-          [
-            "1087",
-            "1095",
-            "1047",
-            "1066"
-          ],
-          3,
-          "William defeated Harold Godwinson on 14 October 1066."
-        ],
-        [
           "What was the main purpose of the First Crusade's call in 1095?",
           [
             "To convert Scandinavia",
@@ -652,28 +663,6 @@
           ],
           3,
           "Pope Urban II called for help to retake Jerusalem."
-        ],
-        [
-          "Which document, sealed in 1215, limited the English king's power?",
-          [
-            "Act of Settlement",
-            "Domesday Book",
-            "Bill of Rights",
-            "Magna Carta"
-          ],
-          3,
-          "King John sealed Magna Carta under pressure from the barons."
-        ],
-        [
-          "What disease swept Europe from 1347, killing a large share of the population?",
-          [
-            "Smallpox",
-            "Plague",
-            "Cholera",
-            "Typhus"
-          ],
-          1,
-          "The Black Death reached Europe via trading ships in 1347."
         ],
         [
           "Who was the Mongol leader who founded the Yuan dynasty in China?",
@@ -762,17 +751,6 @@
           ],
           3,
           "Norse settlers established L'Anse aux Meadows around 1000 CE."
-        ],
-        [
-          "Which Frankish king was crowned Emperor of the Romans in 800?",
-          [
-            "Louis",
-            "Clovis",
-            "Charlemagne",
-            "Pepin"
-          ],
-          2,
-          "Pope Leo III crowned Charlemagne on Christmas Day, 800."
         ],
         [
           "What was the name of the Mongol capital established by Genghis Khan's successors in Mongolia?",
@@ -984,17 +962,6 @@
           "Ibn Khaldun wrote the Muqaddimah as an introduction to history."
         ],
         [
-          "Which 1215 document was sealed by King John?",
-          [
-            "Domesday Book",
-            "Magna Carta",
-            "Statute of Winchester",
-            "Bill of Rights"
-          ],
-          1,
-          "King John sealed Magna Carta at Runnymede."
-        ],
-        [
           "Which medieval monk is known for the Benedictine Rule?",
           [
             "Francis of Assisi",
@@ -1114,6 +1081,105 @@
           ],
           1,
           "The Treaty of Wallingford made Henry II heir to the English throne."
+        ],
+        [
+          "Which Mongol leader founded the Mongol Empire in 1206?",
+          [
+            "Timur",
+            "Genghis Khan",
+            "Kublai Khan",
+            "Ögedei Khan"
+          ],
+          1,
+          "Temüjin was proclaimed Genghis Khan in 1206 and united the Mongol tribes."
+        ],
+        [
+          "Which French peasant girl led French forces at the siege of Orléans in 1429?",
+          [
+            "Christine de Pizan",
+            "Eleanor of Aquitaine",
+            "Blanche of Castile",
+            "Joan of Arc"
+          ],
+          3,
+          "Joan of Arc helped lift the siege and was burned at Rouen in 1431."
+        ],
+        [
+          "Which Moroccan traveller journeyed across the Islamic world and beyond in the 14th century?",
+          [
+            "Al-Idrisi",
+            "Ibn Jubayr",
+            "Ibn Battuta",
+            "Leo Africanus"
+          ],
+          2,
+          "Ibn Battuta travelled for nearly 30 years, from West Africa to China."
+        ],
+        [
+          "Which ruler of the Mali Empire made a famously lavish pilgrimage to Mecca in 1324?",
+          [
+            "Askia Muhammad",
+            "Sonni Ali",
+            "Sundiata Keita",
+            "Mansa Musa"
+          ],
+          3,
+          "Mansa Musa's gold spending in Cairo was remembered for years."
+        ],
+        [
+          "Which Old French epic tells of the death of Charlemagne's knight at Roncevaux?",
+          [
+            "The Nibelungenlied",
+            "The Song of Roland",
+            "The Romance of the Rose",
+            "Beowulf"
+          ],
+          1,
+          "The Song of Roland dates from around 1100."
+        ],
+        [
+          "Which embroidered cloth depicts the Norman Conquest of England?",
+          [
+            "The Bayeux Tapestry",
+            "The Book of Kells",
+            "The Lindisfarne Gospels",
+            "The Unicorn Tapestries"
+          ],
+          0,
+          "It is about 70 m long and is kept in Bayeux, Normandy."
+        ],
+        [
+          "Which English king was killed at the Battle of Bosworth in 1485?",
+          [
+            "Edward IV",
+            "Edward V",
+            "Henry VI",
+            "Richard III"
+          ],
+          3,
+          "His death ended the Wars of the Roses in Henry Tudor's favour."
+        ],
+        [
+          "Which dynasty built most of the Alhambra palace in Granada?",
+          [
+            "Almohad",
+            "Nasrid",
+            "Umayyad",
+            "Almoravid"
+          ],
+          1,
+          "The Nasrids ruled Granada from 1232 until 1492."
+        ],
+        [
+          "What was the incendiary liquid the Byzantines used in naval battles?",
+          [
+            "Pitch rain",
+            "Naphtha bombs",
+            "Dragon oil",
+            "Greek fire"
+          ],
+          3,
+          "Its exact recipe was a state secret and is still unknown."
         ]
       ],
       "Modern History": [
@@ -1184,17 +1250,6 @@
           "It started in Britain in the late 18th century."
         ],
         [
-          "In which year did the French Revolution begin with the storming of the Bastille?",
-          [
-            "1815",
-            "1776",
-            "1789",
-            "1799"
-          ],
-          2,
-          "The Bastille fell on 14 July 1789."
-        ],
-        [
           "Which treaty ended the Thirty Years' War in 1648?",
           [
             "Utrecht",
@@ -1204,17 +1259,6 @@
           ],
           2,
           "The Peace of Westphalia ended the war and reshaped European sovereignty."
-        ],
-        [
-          "Who led India's independence movement through nonviolent civil disobedience?",
-          [
-            "Mahatma Gandhi",
-            "Bal Gangadhar Tilak",
-            "Jawaharlal Nehru",
-            "Subhas Chandra Bose"
-          ],
-          0,
-          "Gandhi led campaigns such as the Salt March of 1930."
         ],
         [
           "Which 1917 event led to the Bolshevik seizure of power in Russia?",
@@ -1237,17 +1281,6 @@
           ],
           1,
           "The United States funded European reconstruction after the Second World War."
-        ],
-        [
-          "The Berlin Wall fell in which year?",
-          [
-            "1961",
-            "1991",
-            "1979",
-            "1989"
-          ],
-          3,
-          "The wall opened on 9 November 1989."
         ],
         [
           "Which empire was dissolved after the First World War, with Mustafa Kemal leading its successor state?",
@@ -1600,17 +1633,6 @@
           ],
           2,
           "The non-aggression pact included secret protocols dividing Poland."
-        ],
-        [
-          "Which 1910 event is often cited as the start of modern revolution in Mexico?",
-          [
-            "Cristero War",
-            "Pastry War",
-            "Mexican Revolution",
-            "Reform War"
-          ],
-          2,
-          "The Mexican Revolution began in 1910 against Porfirio Díaz."
         ],
         [
           "Which 1956 uprising against Soviet rule took place in Budapest?",
@@ -2275,17 +2297,6 @@
           "Jutland was the largest naval battle of the First World War."
         ],
         [
-          "Which 1918 treaty ended Russia's participation in the First World War?",
-          [
-            "Sèvres",
-            "Brest-Litovsk",
-            "Rapallo",
-            "Trianon"
-          ],
-          1,
-          "Bolshevik Russia signed the treaty in March 1918."
-        ],
-        [
           "Which Japanese invasion of China began in 1937?",
           [
             "Sino-French War",
@@ -2699,39 +2710,6 @@
           "Written in 1377, it is a founding work of social science."
         ],
         [
-          "Which philosophical novel features a boy raised alone on an island?",
-          [
-            "The Book of Healing",
-            "Hayy ibn Yaqzan",
-            "Kalila wa Dimna",
-            "The Conference of the Birds"
-          ],
-          1,
-          "Ibn Tufayl wrote it in the 12th century."
-        ],
-        [
-          "Which philosopher wrote 'The Incoherence of the Philosophers' in response to Ibn Rushd?",
-          [
-            "Al-Farabi",
-            "Al-Ghazali",
-            "Al-Kindi",
-            "Ibn Sina"
-          ],
-          1,
-          "Al-Ghazali's Tahafut al-falasifa criticised the Peripatetic philosophers."
-        ],
-        [
-          "Ibn Sina is known in the West as which name?",
-          [
-            "Averroes",
-            "Maimonides",
-            "Alhazen",
-            "Avicenna"
-          ],
-          3,
-          "Avicenna was a physician and philosopher of the Persian world."
-        ],
-        [
           "Ibn Rushd is known in the West as which name?",
           [
             "Al-Kindi",
@@ -2752,17 +2730,6 @@
           ],
           3,
           "Al-Kindi was the first major philosopher writing in Arabic."
-        ],
-        [
-          "What is the 'Second Teacher' title given to in Islamic philosophy?",
-          [
-            "Galen",
-            "Al-Farabi",
-            "Aristotle",
-            "Plato"
-          ],
-          1,
-          "Al-Farabi was called the Second Teacher, after Aristotle."
         ],
         [
           "Which concept refers to the intellect that emanates from the One in Neoplatonic-influenced thought?",
@@ -2996,17 +2963,6 @@
           "The nafs is the self, often discussed in terms of its spiritual struggle."
         ],
         [
-          "Which philosopher wrote 'The Revival of the Religious Sciences'?",
-          [
-            "Al-Ghazali",
-            "Ibn Sina",
-            "Al-Farabi",
-            "Ibn Rushd"
-          ],
-          0,
-          "Al-Ghazali's Ihya' ulum al-din is a central work of Sunni spirituality."
-        ],
-        [
           "Which Sufi order was founded in Konya by followers of Rumi?",
           [
             "Mevlevi",
@@ -3016,17 +2972,6 @@
           ],
           0,
           "The Mevlevi order is known for its whirling dervishes."
-        ],
-        [
-          "Which Islamic thinker is known for the 'Canon' of medicine and the 'Book of Healing'?",
-          [
-            "Al-Khwarizmi",
-            "Ibn Haytham",
-            "Al-Biruni",
-            "Ibn Sina"
-          ],
-          3,
-          "Ibn Sina's Kitab al-Shifa' is a broad philosophical encyclopaedia."
         ],
         [
           "Which term means a legal opinion based on public interest?",
@@ -3049,17 +2994,6 @@
           ],
           1,
           "Tafsir is the interpretation of the Qur'an."
-        ],
-        [
-          "Which 11th-century scholar wrote the 'Incoherence of the Philosophers'?",
-          [
-            "Ibn Bajja",
-            "Ibn Rushd",
-            "Al-Ghazali",
-            "Al-Farabi"
-          ],
-          2,
-          "Al-Ghazali criticised the philosophers in this work."
         ],
         [
           "Which Abbasid caliph founded the House of Wisdom?",
@@ -3128,28 +3062,6 @@
           "Dhikr is the repetitive remembrance of God's names."
         ],
         [
-          "Which 14th-century thinker wrote on the cycles of dynasties?",
-          [
-            "Ibn Tufail",
-            "Ibn Khaldun",
-            "Al-Ghazali",
-            "Al-Farabi"
-          ],
-          1,
-          "Ibn Khaldun's theory of asabiyya explains the rise and fall of states."
-        ],
-        [
-          "Which Andalusian philosopher was a commentator of Aristotle known in Latin as 'The Commentator'?",
-          [
-            "Al-Farabi",
-            "Ibn Sina",
-            "Ibn Bajja",
-            "Ibn Rushd"
-          ],
-          3,
-          "Averroes was called 'The Commentator' by medieval Europeans."
-        ],
-        [
           "Which Islamic school of law is named after Malik ibn Anas?",
           [
             "Hanafi",
@@ -3183,15 +3095,147 @@
           "Ta'wil seeks the inner meaning of scripture."
         ],
         [
-          "Which 9th-century philosopher was called 'the philosopher of the Arabs'?",
+          "Which school of theology stressed reason and held that the Qur'an was created?",
+          [
+            "Ash'ari",
+            "Athari",
+            "Mu'tazila",
+            "Maturidi"
+          ],
+          2,
+          "The Mu'tazilites emphasised rational theology and God's justice."
+        ],
+        [
+          "Which philosopher founded the 'Illuminationist' (Ishraqi) school?",
+          [
+            "Mulla Sadra",
+            "Al-Farabi",
+            "Nasir al-Din al-Tusi",
+            "Suhrawardi"
+          ],
+          3,
+          "Shihab al-Din Suhrawardi (d. 1191) built a philosophy of light and illumination."
+        ],
+        [
+          "Which Persian philosopher developed the 'transcendent theosophy' (al-hikma al-muta'aliya)?",
           [
             "Al-Razi",
-            "Al-Kindi",
+            "Al-Biruni",
             "Ibn Sina",
+            "Mulla Sadra"
+          ],
+          3,
+          "Mulla Sadra (c. 1572–1640) argued for the primacy of existence over essence."
+        ],
+        [
+          "Which philosopher wrote 'The Opinions of the People of the Virtuous City'?",
+          [
+            "Ibn Sina",
+            "Ibn Bajja",
+            "Al-Kindi",
             "Al-Farabi"
           ],
+          3,
+          "Al-Farabi's work is a model of the ideal state, inspired by Plato."
+        ],
+        [
+          "Which physician-philosopher wrote 'Doubts about Galen'?",
+          [
+            "Ibn al-Nafis",
+            "Abu Bakr al-Razi",
+            "Al-Zahrawi",
+            "Ibn Zuhr"
+          ],
           1,
-          "Al-Kindi is known as the first major Arab philosopher."
+          "Al-Razi (d. c. 925) challenged Galen's authority on medical grounds."
+        ],
+        [
+          "Which polymath founded the Maragheh observatory in 1259?",
+          [
+            "Al-Battani",
+            "Al-Biruni",
+            "Ulugh Beg",
+            "Nasir al-Din al-Tusi"
+          ],
+          3,
+          "Al-Tusi built it under the patronage of Hulagu Khan."
+        ],
+        [
+          "Which work did Ibn Rushd write in reply to Al-Ghazali's attack on philosophy?",
+          [
+            "The Book of Healing",
+            "The Incoherence of the Incoherence",
+            "The Decisive Treatise on Proofs",
+            "The Guide for the Perplexed"
+          ],
+          1,
+          "Its Arabic title is Tahafut al-Tahafut."
+        ],
+        [
+          "What does 'usul al-fiqh' study?",
+          [
+            "Qur'anic recitation",
+            "Islamic astronomy",
+            "The principles of Islamic jurisprudence",
+            "Prophetic biography"
+          ],
+          2,
+          "It covers the sources and methods used to derive legal rulings."
+        ],
+        [
+          "Which poet-philosopher wrote 'The Reconstruction of Religious Thought in Islam'?",
+          [
+            "Sayyid Ahmad Khan",
+            "Muhammad Iqbal",
+            "Fazlur Rahman",
+            "Jamal al-Din al-Afghani"
+          ],
+          1,
+          "Iqbal delivered these lectures in the late 1920s."
+        ],
+        [
+          "Which theologian gave his name to the Ash'ari school?",
+          [
+            "Abu Mansur al-Maturidi",
+            "Wasil ibn Ata",
+            "Ahmad ibn Hanbal",
+            "Abu al-Hasan al-Ash'ari"
+          ],
+          3,
+          "Al-Ash'ari (d. 936) broke with the Mu'tazila in middle age."
+        ],
+        [
+          "Which Egyptian scholar argued in the late 19th century that Islam and modern reason are compatible?",
+          [
+            "Rashid Rida",
+            "Taha Husayn",
+            "Sayyid Qutb",
+            "Muhammad Abduh"
+          ],
+          3,
+          "Abduh became Grand Mufti of Egypt in 1899."
+        ],
+        [
+          "What does 'maqasid al-sharia' refer to?",
+          [
+            "Legal punishments",
+            "The higher objectives of Islamic law",
+            "The chain of hadith narrators",
+            "The schools of law"
+          ],
+          1,
+          "They are usually listed as protecting religion, life, intellect, lineage and property."
+        ],
+        [
+          "Which 14th-century Hanbali scholar criticised Greek logic and was imprisoned in Damascus?",
+          [
+            "Ibn Taymiyya",
+            "Ibn Qayyim",
+            "Ibn Kathir",
+            "Al-Dhahabi"
+          ],
+          0,
+          "Ibn Taymiyya died in the Damascus citadel in 1328."
         ]
       ],
       "Theology": [
@@ -3326,17 +3370,6 @@
           ],
           2,
           "The Gita is part of the Mahabharata and set on a battlefield."
-        ],
-        [
-          "Which Reformation leader posted the 95 Theses in 1517?",
-          [
-            "Ulrich Zwingli",
-            "John Calvin",
-            "John Knox",
-            "Martin Luther"
-          ],
-          3,
-          "Luther's theses criticised the sale of indulgences."
         ],
         [
           "What is the first of the Five Pillars of Islam?",
@@ -3559,17 +3592,6 @@
           "Al-Maturidi is a founder of a major school of Islamic theology."
         ],
         [
-          "Which theologian is known for the ontological argument for God's existence?",
-          [
-            "Anselm of Canterbury",
-            "Thomas Aquinas",
-            "Duns Scotus",
-            "William of Ockham"
-          ],
-          0,
-          "Anselm argued that God is that than which nothing greater can be conceived."
-        ],
-        [
           "Which Christian theologian proposed the five ways to prove God's existence?",
           [
             "Thomas Aquinas",
@@ -3623,28 +3645,6 @@
           ],
           2,
           "The Hajj is one of the Five Pillars for those able to undertake it."
-        ],
-        [
-          "What does 'Trinity' mean in Christian theology?",
-          [
-            "Three persons in one God",
-            "Three sacraments",
-            "Three gospels",
-            "Three angels"
-          ],
-          0,
-          "The Trinity is the doctrine of one God in three persons."
-        ],
-        [
-          "Which Christian theologian wrote 'The City of God'?",
-          [
-            "Tertullian",
-            "Augustine",
-            "Origen",
-            "Jerome"
-          ],
-          1,
-          "Augustine wrote it after the sack of Rome in 410."
         ],
         [
           "What is 'predestination' in Christian theology?",
@@ -3744,6 +3744,83 @@
           ],
           0,
           "Pentecost marks the coming of the Holy Spirit to the apostles."
+        ],
+        [
+          "Which Danish thinker wrote 'Fear and Trembling', about Abraham and faith?",
+          [
+            "Søren Kierkegaard",
+            "Karl Barth",
+            "Paul Tillich",
+            "N. F. S. Grundtvig"
+          ],
+          0,
+          "Kierkegaard published it in 1843 under the pseudonym Johannes de Silentio."
+        ],
+        [
+          "Which German theologian wrote 'The Cost of Discipleship' and was executed by the Nazis in 1945?",
+          [
+            "Karl Barth",
+            "Dietrich Bonhoeffer",
+            "Rudolf Bultmann",
+            "Martin Niemöller"
+          ],
+          1,
+          "Bonhoeffer was hanged at Flossenbürg in April 1945."
+        ],
+        [
+          "Which Hindu deity is shown with an elephant's head?",
+          [
+            "Murugan",
+            "Hanuman",
+            "Ganesha",
+            "Shiva"
+          ],
+          2,
+          "Ganesha is honoured as the remover of obstacles."
+        ],
+        [
+          "What is the Christian doctrine that God became human in Jesus called?",
+          [
+            "Resurrection",
+            "Ascension",
+            "Incarnation",
+            "Atonement"
+          ],
+          2,
+          "From the Latin for 'being made flesh'."
+        ],
+        [
+          "Which 20th-century theologian called for 'demythologising' the New Testament?",
+          [
+            "Rudolf Bultmann",
+            "Paul Tillich",
+            "Jürgen Moltmann",
+            "Karl Rahner"
+          ],
+          0,
+          "Bultmann argued the message should be freed from its ancient world-view."
+        ],
+        [
+          "What is the Jewish weekly day of rest called?",
+          [
+            "Sukkot",
+            "Purim",
+            "Shabbat",
+            "Yom Kippur"
+          ],
+          2,
+          "Shabbat runs from Friday evening to Saturday evening."
+        ],
+        [
+          "What is the name for the Prophet Muhammad's night journey and ascension?",
+          [
+            "Hijra",
+            "Eid al-Adha",
+            "Laylat al-Qadr",
+            "Isra and Mi'raj"
+          ],
+          3,
+          "The journey goes to Jerusalem and up through the heavens."
         ]
       ],
       "Ethics": [
@@ -3814,17 +3891,6 @@
           "Founded by Zeno of Citium around 300 BC."
         ],
         [
-          "Which ethical theory judges actions by their consequences?",
-          [
-            "Deontology",
-            "Contractualism",
-            "Utilitarianism",
-            "Virtue ethics"
-          ],
-          2,
-          "Utilitarians such as Bentham and Mill assess actions by overall well-being produced."
-        ],
-        [
           "Which philosopher wrote the 'Nicomachean Ethics'?",
           [
             "Zeno",
@@ -3834,17 +3900,6 @@
           ],
           3,
           "Aristotle's ethics centres on eudaimonia and virtue."
-        ],
-        [
-          "Immanuel Kant's ethics is based on what principle?",
-          [
-            "Social contract",
-            "Divine command",
-            "The categorical imperative",
-            "Maximising happiness"
-          ],
-          2,
-          "Kant held that we should act only on maxims we could will as universal laws."
         ],
         [
           "What is the 'trolley problem' used to test?",
@@ -3902,17 +3957,6 @@
           "Courage lies between fear and recklessness."
         ],
         [
-          "Which ethicist is associated with the 'veil of ignorance'?",
-          [
-            "John Rawls",
-            "Robert Nozick",
-            "Peter Singer",
-            "Bernard Williams"
-          ],
-          0,
-          "Rawls asked what principles people would choose without knowing their place in society."
-        ],
-        [
           "What is 'moral relativism'?",
           [
             "Morality is absolute",
@@ -3944,28 +3988,6 @@
           ],
           1,
           "Hume noted that moral conclusions cannot be derived from factual premises alone."
-        ],
-        [
-          "Which philosopher proposed the 'categorical imperative'?",
-          [
-            "Immanuel Kant",
-            "Aristotle",
-            "John Stuart Mill",
-            "Jeremy Bentham"
-          ],
-          0,
-          "Kant's categorical imperative is a test for moral maxims."
-        ],
-        [
-          "Which theory holds that virtue is the foundation of ethics?",
-          [
-            "Utilitarianism",
-            "Virtue ethics",
-            "Egoism",
-            "Deontology"
-          ],
-          1,
-          "Virtue ethics focuses on character rather than rules or outcomes."
         ],
         [
           "Which ethicist argued that the greatest happiness of the greatest number is the measure of right action?",
@@ -4065,17 +4087,6 @@
           ],
           2,
           "Emotivists such as Ayer argued moral statements express attitudes."
-        ],
-        [
-          "Which philosopher wrote 'Utilitarianism' (1863)?",
-          [
-            "Jeremy Bentham",
-            "Henry Sidgwick",
-            "John Stuart Mill",
-            "G. E. Moore"
-          ],
-          2,
-          "Mill's essay defended and refined utilitarianism."
         ],
         [
           "What does 'intrinsic value' mean?",
@@ -4199,17 +4210,6 @@
           "Normative ethics sets standards for right conduct."
         ],
         [
-          "Which concept asks what is meant by 'good' in moral language?",
-          [
-            "Metaethics",
-            "Applied ethics",
-            "Virtue ethics",
-            "Practical ethics"
-          ],
-          0,
-          "Metaethics examines the nature and status of moral claims."
-        ],
-        [
           "What is 'the principle of double effect'?",
           [
             "Two equal duties",
@@ -4276,17 +4276,6 @@
           "Behind the veil, people choose principles without knowing their own position."
         ],
         [
-          "Which moral theory asks what would a reasonable person agree to?",
-          [
-            "Nihilism",
-            "Contractualism",
-            "Egoism",
-            "Hedonism"
-          ],
-          1,
-          "Contractualism grounds morality in principles that could be justified to others."
-        ],
-        [
           "Which ethicist argued that morality is grounded in what we owe to each other?",
           [
             "Bernard Williams",
@@ -4296,6 +4285,116 @@
           ],
           3,
           "Scanlon's contractualism focuses on principles that no one could reasonably reject."
+        ],
+        [
+          "Who wrote 'Groundwork of the Metaphysics of Morals' (1785)?",
+          [
+            "Immanuel Kant",
+            "David Hume",
+            "G. W. F. Hegel",
+            "Jean-Jacques Rousseau"
+          ],
+          0,
+          "Kant's short book sets out the categorical imperative."
+        ],
+        [
+          "Which philosopher proposed the 'experience machine' thought experiment?",
+          [
+            "Bernard Williams",
+            "Thomas Nagel",
+            "Robert Nozick",
+            "Derek Parfit"
+          ],
+          2,
+          "Nozick used it in 1974 to argue that pleasure is not all that matters."
+        ],
+        [
+          "Who stated the 'harm principle': power over someone is justified only to prevent harm to others?",
+          [
+            "John Locke",
+            "John Stuart Mill",
+            "Thomas Hobbes",
+            "Jeremy Bentham"
+          ],
+          1,
+          "Mill set it out in 'On Liberty' (1859)."
+        ],
+        [
+          "Which Chinese philosopher taught 'ren' (humaneness) and filial piety?",
+          [
+            "Confucius",
+            "Laozi",
+            "Mozi",
+            "Zhuangzi"
+          ],
+          0,
+          "Confucius's sayings are collected in the 'Analects'."
+        ],
+        [
+          "Which philosopher's work on population ethics led to the 'repugnant conclusion'?",
+          [
+            "R. M. Hare",
+            "Derek Parfit",
+            "Peter Singer",
+            "John Rawls"
+          ],
+          1,
+          "Parfit described it in 'Reasons and Persons' (1984)."
+        ],
+        [
+          "Who wrote 'After Virtue' (1981)?",
+          [
+            "Alasdair MacIntyre",
+            "Elizabeth Anscombe",
+            "Martha Nussbaum",
+            "Charles Taylor"
+          ],
+          0,
+          "MacIntyre argued for a return to Aristotelian virtue."
+        ],
+        [
+          "In Plato's 'Republic', which story about a ring that makes its wearer invisible asks why we should be just?",
+          [
+            "The Myth of Er",
+            "The Ring of Polycrates",
+            "The Allegory of the Cave",
+            "The Ring of Gyges"
+          ],
+          3,
+          "Glaucon asks whether anyone would stay just if they could never be caught."
+        ],
+        [
+          "What does the Greek term 'akrasia' mean?",
+          [
+            "Practical wisdom",
+            "Weakness of will",
+            "Excess pride",
+            "Peace of mind"
+          ],
+          1,
+          "Akrasia is acting against your own better judgement."
+        ],
+        [
+          "Who wrote 'The Fable of the Bees', arguing that private vices produce public benefits?",
+          [
+            "Adam Smith",
+            "Bernard Mandeville",
+            "Francis Hutcheson",
+            "Jonathan Swift"
+          ],
+          1,
+          "Mandeville published the full version in 1714."
+        ],
+        [
+          "Which thinker wrote 'The Theory of Moral Sentiments' (1759)?",
+          [
+            "Thomas Reid",
+            "David Hume",
+            "Adam Smith",
+            "Edmund Burke"
+          ],
+          2,
+          "Smith grounded morality in sympathy, years before 'The Wealth of Nations'."
         ]
       ],
       "Logic": [
@@ -4377,39 +4476,6 @@
           "Modus ponens affirms the antecedent to conclude the consequent."
         ],
         [
-          "What is the truth value of 'P or not P' in classical logic?",
-          [
-            "Undefined",
-            "Always false",
-            "Always true",
-            "Sometimes true"
-          ],
-          2,
-          "This is the law of excluded middle, a tautology."
-        ],
-        [
-          "Which fallacy attacks the person rather than the argument?",
-          [
-            "Ad hominem",
-            "Straw man",
-            "False dilemma",
-            "Begging the question"
-          ],
-          0,
-          "Ad hominem dismisses a claim by criticising its proponent."
-        ],
-        [
-          "Who is credited with founding formal syllogistic logic?",
-          [
-            "Aristotle",
-            "Frege",
-            "Euclid",
-            "Plato"
-          ],
-          0,
-          "Aristotle systematised syllogisms in the Organon."
-        ],
-        [
           "What does 'valid' mean for an argument?",
           [
             "If premises are true, the conclusion must be true",
@@ -4474,17 +4540,6 @@
           ],
           1,
           "Intuitionistic logic rejects the law of excluded middle for unproven claims."
-        ],
-        [
-          "What is a 'tautology'?",
-          [
-            "A paradox",
-            "A statement always true by its form",
-            "A contingent claim",
-            "A statement always false"
-          ],
-          1,
-          "Tautologies are true under every interpretation of their components."
         ],
         [
           "Which symbol is used for 'for all' in predicate logic?",
@@ -4817,17 +4872,6 @@
           "P if and only if Q means P and Q are equivalent."
         ],
         [
-          "Which fallacy argues in a circle, using the conclusion as a premise?",
-          [
-            "Circular reasoning",
-            "Ad hominem",
-            "False cause",
-            "Slippery slope"
-          ],
-          0,
-          "Circular reasoning assumes what it sets out to prove."
-        ],
-        [
           "Which Boolean value is returned when a statement is true?",
           [
             "1",
@@ -4848,6 +4892,94 @@
           ],
           1,
           "Every proposition is either true or false."
+        ],
+        [
+          "Which logician proved the incompleteness theorems in 1931?",
+          [
+            "Alan Turing",
+            "Alfred Tarski",
+            "Kurt Gödel",
+            "Bertrand Russell"
+          ],
+          2,
+          "Gödel showed that consistent formal systems of arithmetic contain unprovable truths."
+        ],
+        [
+          "Which mathematician gave his name to the algebra of true and false values?",
+          [
+            "Charles Babbage",
+            "George Boole",
+            "John Venn",
+            "Augustus De Morgan"
+          ],
+          1,
+          "Boole published 'The Laws of Thought' in 1854."
+        ],
+        [
+          "Which fallacy distracts from the issue with an irrelevant topic?",
+          [
+            "Slippery slope",
+            "Bandwagon",
+            "Red herring",
+            "Straw man"
+          ],
+          2,
+          "The name comes from using a smelly fish to throw hounds off a scent."
+        ],
+        [
+          "Rejecting a claim because the speaker doesn't follow it themselves is which fallacy?",
+          [
+            "Tu quoque",
+            "Ad populum",
+            "Non sequitur",
+            "Special pleading"
+          ],
+          0,
+          "Latin for 'you too'."
+        ],
+        [
+          "What is the converse of 'If P then Q'?",
+          [
+            "If not Q then not P",
+            "P and not Q",
+            "If not P then not Q",
+            "If Q then P"
+          ],
+          3,
+          "The converse swaps the two parts and is not logically equivalent."
+        ],
+        [
+          "Which paradox asks when removing grains from a heap of sand stops it being a heap?",
+          [
+            "Newcomb's paradox",
+            "Russell's paradox",
+            "Zeno's paradox",
+            "Sorites paradox"
+          ],
+          3,
+          "'Soros' is Greek for heap."
+        ],
+        [
+          "Who proved in 1936 that no general method can decide whether any program halts?",
+          [
+            "Alonzo Church",
+            "Alan Turing",
+            "John von Neumann",
+            "Kurt Gödel"
+          ],
+          1,
+          "Turing's result is known as the undecidability of the halting problem."
+        ],
+        [
+          "What is the contrapositive of 'If P then Q'?",
+          [
+            "If not P then not Q",
+            "If not Q then not P",
+            "P or Q",
+            "If Q then P"
+          ],
+          1,
+          "The contrapositive is always logically equivalent to the original."
         ]
       ],
       "Existentialism": [
@@ -4916,17 +5048,6 @@
           ],
           2,
           "Introduced in 'Thus Spoke Zarathustra'."
-        ],
-        [
-          "Which philosopher wrote 'Being and Nothingness'?",
-          [
-            "Jean-Paul Sartre",
-            "Martin Heidegger",
-            "Albert Camus",
-            "Karl Jaspers"
-          ],
-          0,
-          "Sartre's 1943 work develops his account of freedom and bad faith."
         ],
         [
           "What does Sartre mean by 'bad faith'?",
@@ -5109,28 +5230,6 @@
           "'The Frogs' was staged in 405 BC."
         ],
         [
-          "Who wrote the epic 'The Odyssey'?",
-          [
-            "Hesiod",
-            "Homer",
-            "Ovid",
-            "Virgil"
-          ],
-          1,
-          "The Odyssey tells of Odysseus's ten-year journey home."
-        ],
-        [
-          "Which Roman poet wrote the 'Aeneid'?",
-          [
-            "Ovid",
-            "Lucretius",
-            "Horace",
-            "Virgil"
-          ],
-          3,
-          "The Aeneid follows Aeneas from Troy to Italy."
-        ],
-        [
           "What is the main subject of Sophocles' 'Oedipus Rex'?",
           [
             "A shipwreck",
@@ -5151,17 +5250,6 @@
           ],
           1,
           "Aristophanes' comedy imagines women ending a war by a sex strike."
-        ],
-        [
-          "Who wrote 'The Metamorphoses'?",
-          [
-            "Horace",
-            "Ovid",
-            "Catullus",
-            "Juvenal"
-          ],
-          1,
-          "Ovid retells myths of transformation in verse."
         ],
         [
           "Which epic opens with the words 'Sing, goddess, the anger of Achilles'?",
@@ -5228,28 +5316,6 @@
           ],
           0,
           "Phaedo recounts Socrates' death in prison."
-        ],
-        [
-          "Who wrote the satirical 'Gulliver's Travels', drawing on classical models?",
-          [
-            "Alexander Pope",
-            "Jonathan Swift",
-            "Daniel Defoe",
-            "Henry Fielding"
-          ],
-          1,
-          "Swift's satire is often compared with classical satirists."
-        ],
-        [
-          "Who wrote the 'Iliad'?",
-          [
-            "Homer",
-            "Sappho",
-            "Pindar",
-            "Hesiod"
-          ],
-          0,
-          "Homer is traditionally credited with the Iliad and the Odyssey."
         ],
         [
           "Which Greek tragedian wrote 'Agamemnon'?",
@@ -5395,17 +5461,6 @@
           "Plutarch paired Greek and Roman lives for comparison."
         ],
         [
-          "Which Latin poet wrote 'Metamorphoses'?",
-          [
-            "Lucretius",
-            "Catullus",
-            "Virgil",
-            "Ovid"
-          ],
-          3,
-          "Ovid's epic traces transformations from creation to Caesar."
-        ],
-        [
           "Which Roman poet wrote 'De rerum natura'?",
           [
             "Propertius",
@@ -5472,17 +5527,6 @@
           "De officiis is Cicero's guide to moral duty."
         ],
         [
-          "Which Greek poet is known for the 'Homeric Hymns'?",
-          [
-            "Callimachus",
-            "Anonymous",
-            "Hesiod",
-            "Pindar"
-          ],
-          1,
-          "The Homeric Hymns are anonymous, though attributed to Homer by tradition."
-        ],
-        [
           "Which Greek lyric poet wrote 'Epinicians' for victors in games?",
           [
             "Anacreon",
@@ -5492,17 +5536,6 @@
           ],
           3,
           "Pindar composed victory odes for athletes."
-        ],
-        [
-          "Which Latin novel is a satire of Nero's court?",
-          [
-            "Satyricon",
-            "Golden Ass",
-            "Aethiopica",
-            "Daphnis and Chloe"
-          ],
-          0,
-          "Petronius' Satyricon mocks Roman society under Nero."
         ],
         [
           "Who wrote 'The Histories' covering Rome's wars with Carthage?",
@@ -5538,17 +5571,6 @@
           "Statius wrote an epic about the war of the Seven against Thebes."
         ],
         [
-          "Who wrote 'Dialogues' featuring Socrates in Plato's Athens?",
-          [
-            "Aristotle",
-            "Plato",
-            "Isocrates",
-            "Xenophon"
-          ],
-          1,
-          "Plato wrote dialogues featuring Socrates as central speaker."
-        ],
-        [
           "Which Greek comedy writer was known for 'New Comedy'?",
           [
             "Eupolis",
@@ -5582,15 +5604,125 @@
           "Seneca's Moral Letters to Lucilius are a Stoic classic."
         ],
         [
-          "Who wrote 'Aeneid' book six descending into the underworld?",
+          "Which Greek poet wrote 'Works and Days'?",
           [
+            "Hesiod",
+            "Sappho",
+            "Callimachus",
+            "Pindar"
+          ],
+          0,
+          "Hesiod's poem gives advice on farming and honest work."
+        ],
+        [
+          "In the 'Odyssey', what is the name of Odysseus's faithful wife?",
+          [
+            "Helen",
+            "Clytemnestra",
+            "Andromache",
+            "Penelope"
+          ],
+          3,
+          "Penelope held off her suitors for twenty years."
+        ],
+        [
+          "Which Roman poet wrote 'The Art of Love' (Ars Amatoria)?",
+          [
+            "Propertius",
             "Ovid",
-            "Virgil",
-            "Lucan",
-            "Horace"
+            "Catullus",
+            "Tibullus"
           ],
           1,
-          "Aeneas visits the underworld in book six of the Aeneid."
+          "The poem may have played a part in Augustus exiling Ovid in 8 CE."
+        ],
+        [
+          "Which Roman poet addressed love poems to a woman he called 'Lesbia'?",
+          [
+            "Virgil",
+            "Catullus",
+            "Horace",
+            "Lucan"
+          ],
+          1,
+          "Catullus wrote in the 1st century BCE."
+        ],
+        [
+          "Which Greek storyteller is credited with the fable 'The Tortoise and the Hare'?",
+          [
+            "Lucian",
+            "Aesop",
+            "Menander",
+            "Hesiod"
+          ],
+          1,
+          "Aesop is said to have been a slave on Samos in the 6th century BCE."
+        ],
+        [
+          "In the 'Iliad', which Trojan prince is killed by Achilles?",
+          [
+            "Paris",
+            "Priam",
+            "Aeneas",
+            "Hector"
+          ],
+          3,
+          "Achilles kills Hector to avenge Patroclus."
+        ],
+        [
+          "Which one-eyed giant does Odysseus blind?",
+          [
+            "Typhon",
+            "Antaeus",
+            "Argus",
+            "Polyphemus"
+          ],
+          3,
+          "Odysseus tells the Cyclops his name is 'Nobody'."
+        ],
+        [
+          "Which Roman playwright wrote the comedy 'The Pot of Gold' (Aulularia)?",
+          [
+            "Terence",
+            "Plautus",
+            "Ennius",
+            "Seneca"
+          ],
+          1,
+          "Plautus's plays later influenced Shakespeare and Molière."
+        ],
+        [
+          "Which Roman satirist coined the phrase 'bread and circuses'?",
+          [
+            "Martial",
+            "Horace",
+            "Juvenal",
+            "Persius"
+          ],
+          2,
+          "It appears in Juvenal's tenth Satire."
+        ],
+        [
+          "Which Greek philosopher analysed tragedy in the 'Poetics'?",
+          [
+            "Aristotle",
+            "Plato",
+            "Plotinus",
+            "Longinus"
+          ],
+          0,
+          "Aristotle introduced ideas such as catharsis and hamartia."
+        ],
+        [
+          "Which Roman historian wrote 'From the Founding of the City' (Ab Urbe Condita)?",
+          [
+            "Suetonius",
+            "Livy",
+            "Sallust",
+            "Tacitus"
+          ],
+          1,
+          "Livy's history originally ran to 142 books."
         ]
       ],
       "Poetry": [
@@ -5672,28 +5804,6 @@
           "Keats wrote the ode in 1819."
         ],
         [
-          "What is a sonnet traditionally made of?",
-          [
-            "20 lines",
-            "14 lines",
-            "12 lines",
-            "16 lines"
-          ],
-          1,
-          "The sonnet is a fourteen-line poem in iambic pentameter."
-        ],
-        [
-          "Who wrote 'The Waste Land'?",
-          [
-            "Ezra Pound",
-            "W. B. Yeats",
-            "T. S. Eliot",
-            "Wilfred Owen"
-          ],
-          2,
-          "Eliot's 1922 poem is a landmark of modernism."
-        ],
-        [
           "Which poet wrote 'Do not go gentle into that good night'?",
           [
             "Philip Larkin",
@@ -5714,17 +5824,6 @@
           ],
           2,
           "Alliteration repeats initial consonant sounds, as in 'bright blue'."
-        ],
-        [
-          "Which Japanese form has three lines and 5-7-5 syllables?",
-          [
-            "Haiku",
-            "Tanka",
-            "Ghazal",
-            "Sestina"
-          ],
-          0,
-          "Haiku typically uses a 5-7-5 syllable pattern."
         ],
         [
           "What is an 'ode'?",
@@ -6013,17 +6112,6 @@
           "Kipling's poem offers advice on self-control and character."
         ],
         [
-          "Who wrote 'The Waste Land' and 'The Hollow Men'?",
-          [
-            "W. H. Auden",
-            "T. S. Eliot",
-            "Ezra Pound",
-            "Dylan Thomas"
-          ],
-          1,
-          "Both poems are by T. S. Eliot."
-        ],
-        [
           "Who wrote 'Funeral Blues'?",
           [
             "W. H. Auden",
@@ -6112,17 +6200,6 @@
           "The line ends Keats's Ode on a Grecian Urn."
         ],
         [
-          "Who wrote 'Paradise Lost'?",
-          [
-            "John Milton",
-            "Alexander Pope",
-            "Edmund Spenser",
-            "John Dryden"
-          ],
-          0,
-          "Milton published the epic in 1667."
-        ],
-        [
           "Who wrote 'The Canterbury Tales'?",
           [
             "Geoffrey Chaucer",
@@ -6143,6 +6220,94 @@
           ],
           2,
           "Burns wrote the narrative poem in 1790."
+        ],
+        [
+          "Which Persian poet wrote the 'Masnavi'?",
+          [
+            "Hafez",
+            "Rumi",
+            "Ferdowsi",
+            "Saadi"
+          ],
+          1,
+          "Rumi's 'Masnavi' is a vast mystical poem in six books."
+        ],
+        [
+          "Which poet wrote 'Still I Rise'?",
+          [
+            "Maya Angelou",
+            "Gwendolyn Brooks",
+            "Audre Lorde",
+            "Nikki Giovanni"
+          ],
+          0,
+          "Angelou published it in 1978."
+        ],
+        [
+          "Which poet wrote 'Daddy' and 'Lady Lazarus'?",
+          [
+            "Elizabeth Bishop",
+            "Adrienne Rich",
+            "Anne Sexton",
+            "Sylvia Plath"
+          ],
+          3,
+          "Both appeared in Plath's posthumous 'Ariel' (1965)."
+        ],
+        [
+          "Which Chilean poet wrote 'Twenty Love Poems and a Song of Despair'?",
+          [
+            "Gabriela Mistral",
+            "Octavio Paz",
+            "Vicente Huidobro",
+            "Pablo Neruda"
+          ],
+          3,
+          "Neruda published it in 1924, at the age of 19."
+        ],
+        [
+          "Which poet asked 'What happens to a dream deferred?'",
+          [
+            "Paul Laurence Dunbar",
+            "Countee Cullen",
+            "Claude McKay",
+            "Langston Hughes"
+          ],
+          3,
+          "The line opens Hughes's poem 'Harlem' (1951)."
+        ],
+        [
+          "A 19-line poem with two repeating refrains is called a…",
+          [
+            "Rondeau",
+            "Sestina",
+            "Ghazal",
+            "Villanelle"
+          ],
+          3,
+          "Dylan Thomas's 'Do not go gentle' is a famous villanelle."
+        ],
+        [
+          "Which Persian poet, buried in Shiraz, is known for his 'Divan' of ghazals?",
+          [
+            "Attar",
+            "Jami",
+            "Hafez",
+            "Ferdowsi"
+          ],
+          2,
+          "Hafez lived in the 14th century; his tomb is still widely visited."
+        ],
+        [
+          "Who wrote 'The Second Coming', with the line 'Things fall apart; the centre cannot hold'?",
+          [
+            "W. B. Yeats",
+            "Ezra Pound",
+            "T. S. Eliot",
+            "Thomas Hardy"
+          ],
+          0,
+          "Yeats wrote it in 1919."
         ]
       ],
       "Shakespeare": [
@@ -6235,39 +6400,6 @@
           "Richard says it at Bosworth."
         ],
         [
-          "Who is the Moor in 'Othello' manipulated by?",
-          [
-            "Roderigo",
-            "Iago",
-            "Cassio",
-            "Brabantio"
-          ],
-          1,
-          "Iago poisons Othello's mind against Desdemona."
-        ],
-        [
-          "Which play is set on the island ruled by the magician Prospero?",
-          [
-            "The Tempest",
-            "A Midsummer Night's Dream",
-            "As You Like It",
-            "Twelfth Night"
-          ],
-          0,
-          "Prospero uses magic to shape the lives of those shipwrecked on the island."
-        ],
-        [
-          "Which Shakespearean tragedy involves three witches?",
-          [
-            "Macbeth",
-            "Titus Andronicus",
-            "King Lear",
-            "Coriolanus"
-          ],
-          0,
-          "The witches prophesy Macbeth's rise and fall."
-        ],
-        [
           "How many sonnets did Shakespeare publish?",
           [
             "24",
@@ -6299,17 +6431,6 @@
           ],
           0,
           "Shylock demands a pound of flesh from Antonio."
-        ],
-        [
-          "Which Shakespeare character says 'To be, or not to be'?",
-          [
-            "Romeo",
-            "Hamlet",
-            "Lear",
-            "Macbeth"
-          ],
-          1,
-          "Hamlet's soliloquy meditates on life, death and action."
         ],
         [
           "Who murdered Hamlet's father?",
@@ -6409,17 +6530,6 @@
           ],
           1,
           "Sir John Falstaff is a comic knight in the Henry IV plays."
-        ],
-        [
-          "Which play is set in Verona?",
-          [
-            "Romeo and Juliet",
-            "The Taming of the Shrew",
-            "Twelfth Night",
-            "Much Ado About Nothing"
-          ],
-          0,
-          "The Capulets and Montagues feud in Verona."
         ],
         [
           "Who is Cordelia's father in 'King Lear'?",
@@ -6543,17 +6653,6 @@
           "Lovers and fairies collide in the forest near Athens."
         ],
         [
-          "Which play features the Weird Sisters?",
-          [
-            "Macbeth",
-            "Hamlet",
-            "Othello",
-            "Julius Caesar"
-          ],
-          0,
-          "Shakespeare's witches are also called the Weird Sisters."
-        ],
-        [
           "Which Shakespeare play includes the character Rosalind?",
           [
             "Twelfth Night",
@@ -6585,28 +6684,6 @@
           ],
           1,
           "Titania is the fairy queen who falls for Bottom."
-        ],
-        [
-          "In which play is Othello's wife named?",
-          [
-            "Desdemona",
-            "Bianca",
-            "Cordelia",
-            "Emilia"
-          ],
-          0,
-          "Desdemona is the wife Othello murders."
-        ],
-        [
-          "Which play centres on a dispute about a pound of flesh?",
-          [
-            "Measure for Measure",
-            "The Merchant of Venice",
-            "Titus Andronicus",
-            "Timon of Athens"
-          ],
-          1,
-          "Shylock demands the flesh as payment of a debt."
         ],
         [
           "Which Shakespeare play is set during the Wars of the Roses?",
@@ -6695,6 +6772,127 @@
           ],
           1,
           "Nerissa is Portia's waiting woman in The Merchant of Venice."
+        ],
+        [
+          "In 'Romeo and Juliet', which family does Juliet belong to?",
+          [
+            "Capulet",
+            "Tybalt",
+            "Montague",
+            "Escalus"
+          ],
+          0,
+          "The Capulets and Montagues are the feuding houses of Verona."
+        ],
+        [
+          "Which play has the line 'The lady doth protest too much, methinks'?",
+          [
+            "As You Like It",
+            "Much Ado About Nothing",
+            "Hamlet",
+            "Othello"
+          ],
+          2,
+          "Queen Gertrude says it while watching the play-within-a-play."
+        ],
+        [
+          "In 'The Merchant of Venice', who disguises herself as a lawyer?",
+          [
+            "Nerissa",
+            "Portia",
+            "Jessica",
+            "Rosalind"
+          ],
+          1,
+          "Portia defeats Shylock's bond in court."
+        ],
+        [
+          "Which play features Petruchio and Katherina?",
+          [
+            "All's Well That Ends Well",
+            "Love's Labour's Lost",
+            "The Taming of the Shrew",
+            "The Comedy of Errors"
+          ],
+          2,
+          "Petruchio sets out to 'tame' the strong-willed Katherina."
+        ],
+        [
+          "Which Shakespeare play centres on a Roman general's love for the Queen of Egypt?",
+          [
+            "Julius Caesar",
+            "Coriolanus",
+            "Antony and Cleopatra",
+            "Titus Andronicus"
+          ],
+          2,
+          "It follows Antony and Cleopatra to their deaths."
+        ],
+        [
+          "In 'Macbeth', whose descendants do the witches say will be kings?",
+          [
+            "Duncan",
+            "Macduff",
+            "Malcolm",
+            "Banquo"
+          ],
+          3,
+          "Fearing this, Macbeth has Banquo murdered."
+        ],
+        [
+          "Which play contains the stage direction 'Exit, pursued by a bear'?",
+          [
+            "Cymbeline",
+            "Pericles",
+            "The Tempest",
+            "The Winter's Tale"
+          ],
+          3,
+          "Antigonus exits this way in Act 3."
+        ],
+        [
+          "Which character in 'Hamlet' drowns after going mad?",
+          [
+            "Laertes",
+            "Polonius",
+            "Ophelia",
+            "Gertrude"
+          ],
+          2,
+          "Gertrude reports Ophelia's drowning in Act 4."
+        ],
+        [
+          "In 'Othello', what is the name of Iago's wife?",
+          [
+            "Hero",
+            "Bianca",
+            "Desdemona",
+            "Emilia"
+          ],
+          3,
+          "Emilia finally exposes Iago's plot."
+        ],
+        [
+          "In which town was Shakespeare born?",
+          [
+            "Warwick",
+            "Stratford-upon-Avon",
+            "London",
+            "Oxford"
+          ],
+          1,
+          "He was baptised there in April 1564."
+        ],
+        [
+          "In 'King Lear', which character has his eyes put out?",
+          [
+            "Albany",
+            "Gloucester",
+            "Edgar",
+            "Kent"
+          ],
+          1,
+          "Cornwall blinds Gloucester on stage."
         ]
       ],
       "World Literature": [
@@ -7260,17 +7458,6 @@
           "Austen's 1813 novel follows Elizabeth Bennet."
         ],
         [
-          "Who wrote 'The Count of Monte Cristo' and 'The Three Musketeers'?",
-          [
-            "Gustave Flaubert",
-            "Émile Zola",
-            "Victor Hugo",
-            "Alexandre Dumas"
-          ],
-          3,
-          "Both novels are by Alexandre Dumas."
-        ],
-        [
           "Who wrote 'A Tale of Two Cities'?",
           [
             "Thomas Hardy",
@@ -7394,17 +7581,6 @@
           "Mrs Dalloway unfolds in London in June."
         ],
         [
-          "Who wrote 'Beloved'?",
-          [
-            "Toni Morrison",
-            "Maya Angelou",
-            "Alice Walker",
-            "Zora Neale Hurston"
-          ],
-          0,
-          "Morrison's 1987 novel deals with slavery and its legacy."
-        ],
-        [
           "Which novel opens 'Call me Ishmael'?",
           [
             "Typee",
@@ -7447,17 +7623,6 @@
           ],
           1,
           "Ishiguro's 1989 novel is narrated by a butler at Darlington Hall."
-        ],
-        [
-          "Who wrote 'Nineteen Eighty-Four'?",
-          [
-            "George Orwell",
-            "H. G. Wells",
-            "Anthony Burgess",
-            "Aldous Huxley"
-          ],
-          0,
-          "Orwell's novel is about the totalitarian state Oceania."
         ],
         [
           "Which novel by Chinua Achebe was published after 'Things Fall Apart'?",
@@ -7552,28 +7717,6 @@
           "A triptych now in the Prado."
         ],
         [
-          "Who painted the 'Mona Lisa'?",
-          [
-            "Raphael",
-            "Michelangelo",
-            "Leonardo da Vinci",
-            "Titian"
-          ],
-          2,
-          "Leonardo worked on the portrait in Florence from about 1503."
-        ],
-        [
-          "Which artist painted the ceiling of the Sistine Chapel?",
-          [
-            "Michelangelo",
-            "Donatello",
-            "Botticelli",
-            "Perugino"
-          ],
-          0,
-          "Michelangelo painted the ceiling between 1508 and 1512."
-        ],
-        [
           "Who sculpted 'David' in Florence?",
           [
             "Michelangelo",
@@ -7594,17 +7737,6 @@
           ],
           3,
           "Brunelleschi and Alberti formalised linear perspective."
-        ],
-        [
-          "Which painter's 'The Birth of Venus' shows a goddess on a shell?",
-          [
-            "Mantegna",
-            "Titian",
-            "Botticelli",
-            "Giorgione"
-          ],
-          2,
-          "Botticelli painted the Venus in the 1480s for the Medici."
         ],
         [
           "Which Renaissance architect designed the dome of Florence Cathedral?",
@@ -7959,17 +8091,6 @@
           "Holbein's painting contains an anamorphic skull."
         ],
         [
-          "Which Renaissance painter is known for the 'Adoration of the Magi' and 'Spring'?",
-          [
-            "Titian",
-            "Giorgione",
-            "Filippo Lippi",
-            "Sandro Botticelli"
-          ],
-          3,
-          "Botticelli painted both works for Florentine patrons."
-        ],
-        [
           "Who painted 'Lady with an Ermine'?",
           [
             "Raphael",
@@ -8003,17 +8124,6 @@
           "Michelangelo painted the Last Judgment on the altar wall."
         ],
         [
-          "Which Florentine painter's 'Birth of Venus' is in the Uffizi?",
-          [
-            "Botticelli",
-            "Raphael",
-            "Titian",
-            "Leonardo"
-          ],
-          0,
-          "The painting hangs in the Uffizi gallery."
-        ],
-        [
           "Which Renaissance printer produced the Aldine editions in Venice?",
           [
             "Aldus Manutius",
@@ -8045,6 +8155,72 @@
           ],
           1,
           "Vasari's Lives is a major source on Italian artists."
+        ],
+        [
+          "Which Dominican friar led the 'Bonfire of the Vanities' in Florence in 1497?",
+          [
+            "Marsilio Ficino",
+            "Girolamo Savonarola",
+            "Pico della Mirandola",
+            "Bernardino of Siena"
+          ],
+          1,
+          "Savonarola was himself executed in Florence in 1498."
+        ],
+        [
+          "Who developed movable-type printing in Europe around 1440?",
+          [
+            "William Caxton",
+            "Johannes Gutenberg",
+            "Aldus Manutius",
+            "Nicolas Jenson"
+          ],
+          1,
+          "His Bible was printed in Mainz around 1455."
+        ],
+        [
+          "Which Flemish artist painted 'The Hunters in the Snow' (1565)?",
+          [
+            "Hans Memling",
+            "Rogier van der Weyden",
+            "Pieter Bruegel the Elder",
+            "Quentin Matsys"
+          ],
+          2,
+          "It belongs to a series showing the seasons."
+        ],
+        [
+          "Which goldsmith-sculptor made the bronze 'Perseus with the Head of Medusa'?",
+          [
+            "Giambologna",
+            "Verrocchio",
+            "Ghiberti",
+            "Benvenuto Cellini"
+          ],
+          3,
+          "It stands in Florence's Loggia dei Lanzi."
+        ],
+        [
+          "Which painter frescoed the dome of Parma Cathedral with the 'Assumption of the Virgin'?",
+          [
+            "Correggio",
+            "Mantegna",
+            "Pontormo",
+            "Parmigianino"
+          ],
+          0,
+          "Correggio's soaring figures influenced Baroque ceiling painting."
+        ],
+        [
+          "Which Medici ruler of Florence was nicknamed 'the Magnificent'?",
+          [
+            "Lorenzo de' Medici",
+            "Cosimo de' Medici",
+            "Giovanni de' Medici",
+            "Piero de' Medici"
+          ],
+          0,
+          "Lorenzo (1449–1492) was a major patron of artists such as Botticelli."
         ]
       ],
       "Modern Art": [
@@ -8126,17 +8302,6 @@
           "Cubism broke objects into geometric planes seen from multiple viewpoints."
         ],
         [
-          "Who painted 'The Persistence of Memory' with melting clocks?",
-          [
-            "Joan Miró",
-            "René Magritte",
-            "Salvador Dalí",
-            "Max Ernst"
-          ],
-          2,
-          "Dalí's 1931 painting is a key Surrealist work."
-        ],
-        [
           "Which artist is known for 'Composition with Red, Blue and Yellow' and abstract grids?",
           [
             "Kazimir Malevich",
@@ -8203,17 +8368,6 @@
           "Rothko's floating rectangles of colour define his mature style."
         ],
         [
-          "Which artist's 'Guernica' responds to the bombing of a Basque town?",
-          [
-            "Francis Bacon",
-            "Diego Rivera",
-            "Pablo Picasso",
-            "Joan Miró"
-          ],
-          2,
-          "Picasso painted Guernica in 1937 after the Nazi-supported bombing."
-        ],
-        [
           "What is 'action painting' associated with?",
           [
             "Frida Kahlo",
@@ -8234,17 +8388,6 @@
           ],
           0,
           "Surrealists drew on Freud to explore dreams and automatism."
-        ],
-        [
-          "Who painted 'Starry Night'?",
-          [
-            "Paul Cézanne",
-            "Georges Seurat",
-            "Vincent van Gogh",
-            "Claude Monet"
-          ],
-          2,
-          "Van Gogh painted it from the asylum at Saint-Rémy in 1889."
         ],
         [
           "Who painted 'Les Demoiselles d'Avignon'?",
@@ -8278,17 +8421,6 @@
           ],
           2,
           "Matisse's Blue Nude series was made in the 1900s."
-        ],
-        [
-          "Which Expressionist painted 'The Scream'?",
-          [
-            "Oskar Kokoschka",
-            "Egon Schiele",
-            "Ernst Ludwig Kirchner",
-            "Edvard Munch"
-          ],
-          3,
-          "Munch's 1893 painting is among the most famous images of anxiety."
         ],
         [
           "Who painted 'Composition VIII'?",
@@ -8522,17 +8654,6 @@
           "Seurat's large painting is an early Pointillist work."
         ],
         [
-          "Who painted 'Guernica'?",
-          [
-            "Joan Miró",
-            "Pablo Picasso",
-            "Salvador Dalí",
-            "Diego Rivera"
-          ],
-          1,
-          "Picasso's mural responds to the bombing of Guernica in 1937."
-        ],
-        [
           "Which Surrealist painted 'The Elephants'?",
           [
             "Paul Delvaux",
@@ -8553,17 +8674,6 @@
           ],
           0,
           "Duchamp's 1913 readymade mounted a wheel on a stool."
-        ],
-        [
-          "Who is the author of 'Fountain' (1917)?",
-          [
-            "Man Ray",
-            "Kurt Schwitters",
-            "Hannah Höch",
-            "Marcel Duchamp"
-          ],
-          3,
-          "Duchamp submitted a urinal signed 'R. Mutt' to an exhibition."
         ],
         [
           "Who painted 'The Old Guitarist'?",
@@ -8597,6 +8707,94 @@
           ],
           1,
           "Cézanne painted several versions of the card-player series."
+        ],
+        [
+          "Which Austrian artist painted 'The Kiss' using gold leaf?",
+          [
+            "Egon Schiele",
+            "Oskar Kokoschka",
+            "Gustav Klimt",
+            "Koloman Moser"
+          ],
+          2,
+          "Klimt painted it in 1907–08, during his 'Golden Period'."
+        ],
+        [
+          "Which painter wrote 'Ceci n'est pas une pipe' under a picture of a pipe?",
+          [
+            "René Magritte",
+            "Salvador Dalí",
+            "Joan Miró",
+            "Max Ernst"
+          ],
+          0,
+          "The painting is 'The Treachery of Images' (1929)."
+        ],
+        [
+          "Which British artist displayed a tiger shark preserved in formaldehyde?",
+          [
+            "Anish Kapoor",
+            "Tracey Emin",
+            "Damien Hirst",
+            "Banksy"
+          ],
+          2,
+          "Its title is 'The Physical Impossibility of Death in the Mind of Someone Living' (1991)."
+        ],
+        [
+          "Which anonymous street artist created 'Girl with Balloon'?",
+          [
+            "Keith Haring",
+            "Banksy",
+            "Invader",
+            "Shepard Fairey"
+          ],
+          1,
+          "One version shredded itself just after being sold at auction in 2018."
+        ],
+        [
+          "Which artist made the giant stainless-steel 'Balloon Dog' sculptures?",
+          [
+            "Anish Kapoor",
+            "Takashi Murakami",
+            "Jeff Koons",
+            "Claes Oldenburg"
+          ],
+          2,
+          "One sold in 2013 for over $58 million."
+        ],
+        [
+          "Which early-1900s movement, led by Matisse, was named after the French for 'wild beasts'?",
+          [
+            "Orphism",
+            "Futurism",
+            "Expressionism",
+            "Fauvism"
+          ],
+          3,
+          "A critic called the painters 'les fauves' at the 1905 Salon."
+        ],
+        [
+          "Which Japanese artist is known for polka dots and 'Infinity Mirror Rooms'?",
+          [
+            "Yayoi Kusama",
+            "Takashi Murakami",
+            "Yoshitomo Nara",
+            "Hiroshi Sugimoto"
+          ],
+          0,
+          "Kusama has worked with dots since the 1950s."
+        ],
+        [
+          "Which Post-Impressionist painted many scenes of Tahiti?",
+          [
+            "Toulouse-Lautrec",
+            "Paul Gauguin",
+            "Paul Signac",
+            "Henri Rousseau"
+          ],
+          1,
+          "Gauguin first went to Tahiti in 1891."
         ]
       ],
       "Architecture": [
@@ -8665,28 +8863,6 @@
           ],
           0,
           "Completed in 1989."
-        ],
-        [
-          "Which architectural style is characterised by pointed arches and flying buttresses?",
-          [
-            "Baroque",
-            "Romanesque",
-            "Gothic",
-            "Neoclassical"
-          ],
-          2,
-          "Gothic cathedrals used pointed arches to reach great height."
-        ],
-        [
-          "Who designed the Sagrada Família in Barcelona?",
-          [
-            "Le Corbusier",
-            "Mies van der Rohe",
-            "Antoni Gaudí",
-            "Frank Lloyd Wright"
-          ],
-          2,
-          "Gaudí worked on it from 1883 until his death in 1926."
         ],
         [
           "Which Greek order is recognised by its scroll-shaped volutes?",
@@ -8874,17 +9050,6 @@
           ],
           0,
           "I. M. Pei's glass pyramid opened in 1989."
-        ],
-        [
-          "Which architect designed the Guggenheim Bilbao?",
-          [
-            "Santiago Calatrava",
-            "Zaha Hadid",
-            "Frank Gehry",
-            "Daniel Libeskind"
-          ],
-          2,
-          "Gehry's titanium-clad museum opened in 1997."
         ],
         [
           "Who designed the Taj Mahal?",
@@ -9107,28 +9272,6 @@
           "Post-and-lintel is the basic structure of Greek temples."
         ],
         [
-          "Who designed the Robie House in Chicago?",
-          [
-            "Frank Lloyd Wright",
-            "Walter Burley Griffin",
-            "Henry Hobson Richardson",
-            "Louis Sullivan"
-          ],
-          0,
-          "Wright designed it in the Prairie style in 1909."
-        ],
-        [
-          "Who designed Villa Savoye near Paris?",
-          [
-            "Le Corbusier",
-            "Adolf Loos",
-            "Alvar Aalto",
-            "Walter Gropius"
-          ],
-          0,
-          "Le Corbusier completed the villa in 1931."
-        ],
-        [
           "Which architect designed Saint Peter's Basilica's dome?",
           [
             "Bramante",
@@ -9171,6 +9314,39 @@
           ],
           3,
           "Le Corbusier's 1955 chapel has a sculptural roof."
+        ],
+        [
+          "The Taj Mahal was built by which Mughal emperor?",
+          [
+            "Akbar",
+            "Babur",
+            "Aurangzeb",
+            "Shah Jahan"
+          ],
+          3,
+          "Shah Jahan built it in memory of his wife Mumtaz Mahal."
+        ],
+        [
+          "Which German design school, founded by Walter Gropius in 1919, shaped modernist architecture?",
+          [
+            "Vienna Secession",
+            "Bauhaus",
+            "De Stijl",
+            "Werkbund"
+          ],
+          1,
+          "The Bauhaus combined crafts, fine art and industrial design."
+        ],
+        [
+          "Which Roman building has the largest unreinforced concrete dome?",
+          [
+            "The Colosseum",
+            "Baths of Caracalla",
+            "Basilica of Maxentius",
+            "The Pantheon"
+          ],
+          3,
+          "The Pantheon's dome, about 43 m across, is still standing after nearly 1,900 years."
         ]
       ],
       "Photography": [
@@ -9263,17 +9439,6 @@
           "Lange photographed Florence Owens Thompson in 1936."
         ],
         [
-          "What does ISO measure in digital cameras?",
-          [
-            "Battery life",
-            "Sensitivity to light",
-            "Colour depth",
-            "Image size"
-          ],
-          1,
-          "Higher ISO increases sensitivity but can add noise."
-        ],
-        [
           "Which photographer is famous for black-and-white landscapes of Yosemite?",
           [
             "Diane Arbus",
@@ -9316,17 +9481,6 @@
           ],
           2,
           "Louis Daguerre's process produced a unique positive image on a silvered plate."
-        ],
-        [
-          "What is the 'rule of thirds'?",
-          [
-            "A lighting formula",
-            "A lens focal length",
-            "A composition guideline dividing the frame into a 3×3 grid",
-            "A shutter speed rule"
-          ],
-          2,
-          "Placing subjects on the grid lines creates balanced composition."
         ],
         [
           "Which photographer is known for self-portraits as various characters in the 1970s?",
@@ -10006,17 +10160,6 @@
           "Written around 300 BC."
         ],
         [
-          "What is the sum of the interior angles of a triangle?",
-          [
-            "270°",
-            "180°",
-            "360°",
-            "90°"
-          ],
-          1,
-          "Any Euclidean triangle has angles summing to 180°."
-        ],
-        [
           "What is the area of a circle with radius 3?",
           [
             "6π",
@@ -10059,17 +10202,6 @@
           ],
           2,
           "V = 4³ = 64."
-        ],
-        [
-          "What is the name of a polygon with eight sides?",
-          [
-            "Decagon",
-            "Nonagon",
-            "Octagon",
-            "Heptagon"
-          ],
-          2,
-          "Octa means eight."
         ],
         [
           "In a circle, what is the distance from centre to edge called?",
@@ -10248,17 +10380,6 @@
           "Obtuse angles lie between 90° and 180°."
         ],
         [
-          "In a right triangle with legs 3 and 4, what is the hypotenuse?",
-          [
-            "6",
-            "7",
-            "12",
-            "5"
-          ],
-          3,
-          "3² + 4² = 25, so the hypotenuse is 5."
-        ],
-        [
           "What is the sum of angles around a point?",
           [
             "180°",
@@ -10402,17 +10523,6 @@
           "Corresponding angles are equal for parallel lines."
         ],
         [
-          "What is the sum of the angles in a triangle?",
-          [
-            "90°",
-            "180°",
-            "270°",
-            "360°"
-          ],
-          1,
-          "Triangle angles always add to 180 degrees."
-        ],
-        [
           "What is the area of a parallelogram with base 8 and height 3?",
           [
             "24",
@@ -10510,6 +10620,39 @@
           ],
           2,
           "Pythagoras: √(3² + 4²) = 5."
+        ],
+        [
+          "What is the volume of a cube with side length 3?",
+          [
+            "27",
+            "9",
+            "18",
+            "36"
+          ],
+          0,
+          "Volume = side³ = 3³ = 27."
+        ],
+        [
+          "What do you call a triangle with all sides of different lengths?",
+          [
+            "Equilateral",
+            "Isosceles",
+            "Right",
+            "Scalene"
+          ],
+          3,
+          "A scalene triangle has no equal sides."
+        ],
+        [
+          "How many degrees is each interior angle of a regular hexagon?",
+          [
+            "135°",
+            "108°",
+            "144°",
+            "120°"
+          ],
+          3,
+          "A hexagon's interior angles total 720°, so each is 720 ÷ 6 = 120°."
         ]
       ],
       "Number Theory": [
@@ -10677,17 +10820,6 @@
           ],
           1,
           "Each term is the sum of the two before it: 8 + 5 = 13."
-        ],
-        [
-          "What is the smallest prime?",
-          [
-            "3",
-            "2",
-            "1",
-            "0"
-          ],
-          1,
-          "1 is not prime by definition, so 2 is the smallest."
         ],
         [
           "What is the sum of the digits of 459?",
@@ -10888,17 +11020,6 @@
           "7 × 6 = 42."
         ],
         [
-          "Which number is the only even prime?",
-          [
-            "6",
-            "0",
-            "4",
-            "2"
-          ],
-          3,
-          "2 is the only even prime number."
-        ],
-        [
           "What is the units digit of 7²?",
           [
             "1",
@@ -11073,6 +11194,50 @@
           ],
           0,
           "4! / 2! = 24 / 2 = 12."
+        ],
+        [
+          "What is the next prime number after 31?",
+          [
+            "37",
+            "33",
+            "39",
+            "35"
+          ],
+          0,
+          "33 = 3 × 11, 35 = 5 × 7, and 37 is prime."
+        ],
+        [
+          "What is the smallest number divisible by each of 1, 2, 3, 4, 5 and 6?",
+          [
+            "30",
+            "360",
+            "120",
+            "60"
+          ],
+          3,
+          "LCM(1…6) = 2² × 3 × 5 = 60."
+        ],
+        [
+          "What is the last digit of 3¹⁰⁰?",
+          [
+            "7",
+            "1",
+            "9",
+            "3"
+          ],
+          1,
+          "Last digits of powers of 3 cycle 3, 9, 7, 1, and 100 is a multiple of 4."
+        ],
+        [
+          "Which conjecture says every even number greater than 2 is the sum of two primes?",
+          [
+            "Goldbach's conjecture",
+            "Collatz conjecture",
+            "Twin prime conjecture",
+            "Riemann hypothesis"
+          ],
+          0,
+          "Goldbach proposed it in a 1742 letter to Euler; it is still unproven."
         ]
       ],
       "Calculus": [
@@ -11154,17 +11319,6 @@
           "Integrating 2x gives x² plus a constant."
         ],
         [
-          "What is the limit of sin(x)/x as x approaches 0?",
-          [
-            "Undefined",
-            "∞",
-            "0",
-            "1"
-          ],
-          3,
-          "This standard limit equals 1."
-        ],
-        [
           "What rule is used to differentiate a product of two functions?",
           [
             "Power rule",
@@ -11185,17 +11339,6 @@
           ],
           0,
           "The derivative at a point is the gradient of the tangent there."
-        ],
-        [
-          "What is ∫ 1/x dx?",
-          [
-            "1/x² + C",
-            "x + C",
-            "eˣ + C",
-            "ln|x| + C"
-          ],
-          3,
-          "The integral of 1/x is the natural logarithm of |x|."
         ],
         [
           "What is the Fundamental Theorem of Calculus linking?",
@@ -11422,17 +11565,6 @@
           "Central banks such as the Bank of England set monetary policy."
         ],
         [
-          "Which global conference addresses climate change through annual meetings?",
-          [
-            "World Expo",
-            "WHO Assembly",
-            "COP",
-            "Interpol Congress"
-          ],
-          2,
-          "The UN Conference of the Parties meets each year on climate action."
-        ],
-        [
           "What is 'soft power'?",
           [
             "Economic sanctions",
@@ -11477,17 +11609,6 @@
           "The IAEA promotes safe use of nuclear technology."
         ],
         [
-          "What does 'WTO' stand for?",
-          [
-            "World Trade Organization",
-            "World Treaty Organization",
-            "Western Trade Office",
-            "World Tourism Office"
-          ],
-          0,
-          "The WTO sets international trade rules."
-        ],
-        [
           "Which body issues the World Happiness Report?",
           [
             "IMF",
@@ -11519,17 +11640,6 @@
           ],
           2,
           "The IMF supports global financial stability."
-        ],
-        [
-          "Which body was created to resolve trade disputes in the 1990s?",
-          [
-            "OPEC",
-            "ASEAN",
-            "WTO",
-            "G7"
-          ],
-          2,
-          "The WTO replaced GATT in 1995."
         ],
         [
           "Which intergovernmental forum groups the largest advanced economies?",
@@ -11708,17 +11818,6 @@
           "The WEF holds its annual meeting in Davos, Switzerland."
         ],
         [
-          "What is the 'G20' mainly for?",
-          [
-            "Cultural exchange",
-            "Military alliance",
-            "Co-operation among major economies",
-            "Sports competition"
-          ],
-          2,
-          "The G20 brings together major advanced and emerging economies."
-        ],
-        [
           "Which organisation publishes the Human Development Index?",
           [
             "IMF",
@@ -11785,15 +11884,81 @@
           "The Global Fund finances programmes against three major diseases."
         ],
         [
-          "Which international body is the main forum for global trade negotiations?",
+          "In which city is the European Central Bank headquartered?",
           [
-            "OPEC",
-            "WTO",
-            "ASEAN",
-            "OECD"
+            "Brussels",
+            "Frankfurt",
+            "Paris",
+            "Luxembourg"
           ],
           1,
-          "The WTO hosts trade negotiations and resolves disputes."
+          "The ECB sets monetary policy for the euro area."
+        ],
+        [
+          "Which group of emerging economies started as 'BRIC' in 2009?",
+          [
+            "BRICS",
+            "G20",
+            "OPEC+",
+            "ASEAN"
+          ],
+          0,
+          "South Africa joined in 2010, adding the 'S'."
+        ],
+        [
+          "Which Swiss city hosts the UN's main European office?",
+          [
+            "Basel",
+            "Bern",
+            "Zurich",
+            "Geneva"
+          ],
+          3,
+          "The UN Office at Geneva is in the Palais des Nations."
+        ],
+        [
+          "What is the single currency used by most EU member states called?",
+          [
+            "Franc",
+            "Ecu",
+            "Euro",
+            "Mark"
+          ],
+          2,
+          "Euro notes and coins entered circulation in 2002."
+        ],
+        [
+          "Which humanitarian organisation was founded in Geneva in 1863?",
+          [
+            "Médecins Sans Frontières",
+            "Oxfam",
+            "Amnesty International",
+            "International Committee of the Red Cross"
+          ],
+          3,
+          "Henry Dunant co-founded it after seeing the aftermath of the Battle of Solferino."
+        ],
+        [
+          "What does 'OECD' stand for?",
+          [
+            "Organisation of Energy Consuming Democracies",
+            "Order of Economic Cooperation Directors",
+            "Organisation for Economic Co-operation and Development",
+            "Office of European Commerce and Defence"
+          ],
+          2,
+          "The OECD was founded in 1961 and is based in Paris."
+        ],
+        [
+          "Which 1987 agreement protects the ozone layer by phasing out CFCs?",
+          [
+            "Rio Declaration",
+            "Paris Agreement",
+            "Montreal Protocol",
+            "Kyoto Protocol"
+          ],
+          2,
+          "It is often called the most successful environmental treaty."
         ]
       ],
       "World Culture": [
@@ -11941,17 +12106,6 @@
           "Flamenco combines singing, guitar, dance and handclapping."
         ],
         [
-          "What is the Day of the Dead (Día de Muertos) mainly celebrated in?",
-          [
-            "Spain",
-            "Peru",
-            "Mexico",
-            "Philippines"
-          ],
-          2,
-          "Mexico marks the day with altars and marigolds."
-        ],
-        [
           "Which Indian classical dance form originated in Tamil Nadu?",
           [
             "Bharatanatyam",
@@ -12071,17 +12225,6 @@
           ],
           3,
           "Peking Opera uses painted facial masks to show character."
-        ],
-        [
-          "Which Spanish musical form uses guitar, singing and dance?",
-          [
-            "Flamenco",
-            "Bossa nova",
-            "Tango",
-            "Fado"
-          ],
-          0,
-          "Flamenco originated in Andalusia."
         ],
         [
           "What is the traditional Brazilian dance-martial art?",
@@ -12315,17 +12458,6 @@
           "Mooncakes are eaten at the Mid-Autumn Festival."
         ],
         [
-          "Which Indian festival of lights is celebrated in autumn?",
-          [
-            "Diwali",
-            "Onam",
-            "Holi",
-            "Baisakhi"
-          ],
-          0,
-          "Diwali usually falls in October or November."
-        ],
-        [
           "Which Italian dish is layered pasta with béchamel and meat sauce?",
           [
             "Risotto",
@@ -12460,17 +12592,6 @@
           "Attributed to Cai Lun around 105 AD."
         ],
         [
-          "Who is credited with inventing the practical telephone in 1876?",
-          [
-            "Thomas Edison",
-            "Guglielmo Marconi",
-            "Alexander Graham Bell",
-            "Nikola Tesla"
-          ],
-          2,
-          "Bell received the US patent in 1876."
-        ],
-        [
           "Which invention did Johannes Gutenberg popularise in Europe?",
           [
             "Telescope",
@@ -12568,17 +12689,6 @@
           ],
           3,
           "They flew Kitty Hawk at Kill Devil Hills, North Carolina."
-        ],
-        [
-          "Who invented the telephone in 1876?",
-          [
-            "Thomas Edison",
-            "Alexander Graham Bell",
-            "Nikola Tesla",
-            "Samuel Morse"
-          ],
-          1,
-          "Bell patented the telephone in the United States in 1876."
         ],
         [
           "Who invented the phonograph?",
@@ -12999,17 +13109,6 @@
           "Huygens patented a pendulum clock in 1657."
         ],
         [
-          "Who developed the first effective antibiotic, penicillin?",
-          [
-            "Louis Pasteur",
-            "Alexander Fleming",
-            "Robert Koch",
-            "Joseph Lister"
-          ],
-          1,
-          "Fleming discovered penicillin in 1928."
-        ],
-        [
           "Who invented the first practical CD player?",
           [
             "Apple",
@@ -13111,17 +13210,6 @@
           "Sushi developed in Japan, originally as preserved fish with rice."
         ],
         [
-          "What is the main ingredient in traditional guacamole?",
-          [
-            "Avocado",
-            "Tomato",
-            "Chickpea",
-            "Mango"
-          ],
-          0,
-          "Guacamole is built around mashed avocado."
-        ],
-        [
           "Which Italian cheese is traditionally used on pasta alla carbonara?",
           [
             "Parmesan or Pecorino",
@@ -13164,17 +13252,6 @@
           ],
           3,
           "Yerba mate is a traditional drink in Argentina, Paraguay and Uruguay."
-        ],
-        [
-          "What is the main grain in traditional sake?",
-          [
-            "Wheat",
-            "Rice",
-            "Barley",
-            "Millet"
-          ],
-          1,
-          "Sake is brewed from polished rice."
         ],
         [
           "Which fruit is used to make the drink 'tequila'?",
@@ -13865,17 +13942,6 @@
           "Fold mountains like the Himalayas form from compression."
         ],
         [
-          "What is the largest hot desert in the world?",
-          [
-            "Sahara",
-            "Gobi",
-            "Mojave",
-            "Kalahari"
-          ],
-          0,
-          "The Sahara covers much of North Africa."
-        ],
-        [
           "Which layer of the atmosphere contains most of the ozone?",
           [
             "Mesosphere",
@@ -13929,17 +13995,6 @@
           ],
           1,
           "Deltas grow where rivers drop their sediment."
-        ],
-        [
-          "Which is the largest desert outside the polar regions?",
-          [
-            "Sahara",
-            "Sonoran",
-            "Gobi",
-            "Arabian"
-          ],
-          0,
-          "The Sahara is the largest hot desert."
         ],
         [
           "What is the Ring of Fire?",
@@ -14006,17 +14061,6 @@
           ],
           2,
           "Lake Baikal in Siberia is the deepest lake."
-        ],
-        [
-          "Which is the highest waterfall in the world?",
-          [
-            "Victoria Falls",
-            "Iguazu Falls",
-            "Angel Falls",
-            "Niagara Falls"
-          ],
-          2,
-          "Angel Falls in Venezuela drops about 979 m."
         ],
         [
           "Which desert is the coldest?",
@@ -14206,17 +14250,6 @@
           "The Nazca plate subducts beneath South America to form the Andes."
         ],
         [
-          "Which is the largest mountain range in the world?",
-          [
-            "Rockies",
-            "Andes",
-            "Alps",
-            "Himalayas"
-          ],
-          1,
-          "The Andes are the longest continental mountain range."
-        ],
-        [
           "What is a 'tsunami'?",
           [
             "Surface wind",
@@ -14325,6 +14358,50 @@
           ],
           1,
           "Tugela Falls in South Africa is the highest in Africa."
+        ],
+        [
+          "What is the name for a large mass of ice moving slowly over land?",
+          [
+            "Iceberg",
+            "Permafrost",
+            "Glacier",
+            "Moraine"
+          ],
+          2,
+          "Glaciers form where snow builds up faster than it melts."
+        ],
+        [
+          "Which type of rock forms from cooled magma or lava?",
+          [
+            "Limestone",
+            "Sedimentary",
+            "Metamorphic",
+            "Igneous"
+          ],
+          3,
+          "Granite and basalt are igneous rocks."
+        ],
+        [
+          "What is the lowest point on dry land on Earth?",
+          [
+            "The Qattara Depression",
+            "The Dead Sea shore",
+            "Lake Assal",
+            "Death Valley"
+          ],
+          1,
+          "The Dead Sea shore lies more than 430 m below sea level."
+        ],
+        [
+          "What do we call the boundary where two tectonic plates move apart?",
+          [
+            "Subduction",
+            "Transform",
+            "Convergent",
+            "Divergent"
+          ],
+          3,
+          "The Mid-Atlantic Ridge is a divergent boundary."
         ]
       ],
       "Maps & Borders": [
@@ -14395,17 +14472,6 @@
           "At the Royal Observatory."
         ],
         [
-          "Which line of latitude is at 0 degrees?",
-          [
-            "Equator",
-            "Tropic of Cancer",
-            "Arctic Circle",
-            "Prime Meridian"
-          ],
-          0,
-          "The Equator divides the Earth into northern and southern hemispheres."
-        ],
-        [
           "Which line of longitude is at 0 degrees?",
           [
             "International Date Line",
@@ -14459,17 +14525,6 @@
           ],
           3,
           "The Mediterranean lies between the two continents."
-        ],
-        [
-          "What is the smallest country in the world by area?",
-          [
-            "Monaco",
-            "Nauru",
-            "Vatican City",
-            "San Marino"
-          ],
-          2,
-          "Vatican City covers about 0.44 km²."
         ],
         [
           "Which strait connects the Mediterranean to the Atlantic?",
@@ -14536,28 +14591,6 @@
           ],
           2,
           "The DMZ runs along the 38th parallel area."
-        ],
-        [
-          "Which country is surrounded entirely by South Africa?",
-          [
-            "Lesotho",
-            "Namibia",
-            "Botswana",
-            "Eswatini"
-          ],
-          0,
-          "Lesotho is an enclave within South Africa."
-        ],
-        [
-          "Which line separates the Northern and Southern Hemispheres?",
-          [
-            "Arctic Circle",
-            "Equator",
-            "Prime Meridian",
-            "Tropic of Cancer"
-          ],
-          1,
-          "The Equator is at 0° latitude."
         ],
         [
           "Which line marks the boundary of the Arctic?",
@@ -14648,17 +14681,6 @@
           "Istanbul lies on both sides of the strait."
         ],
         [
-          "Which country shares a border with 14 other countries?",
-          [
-            "Russia",
-            "China",
-            "Germany",
-            "Brazil"
-          ],
-          1,
-          "China borders fourteen countries."
-        ],
-        [
           "Which mountain range forms much of the border between France and Spain?",
           [
             "Apennines",
@@ -14723,17 +14745,6 @@
           ],
           1,
           "The 49th parallel forms much of the Canada–USA border."
-        ],
-        [
-          "Which border separates the USA and Mexico?",
-          [
-            "Mississippi River",
-            "Rio Grande",
-            "Missouri River",
-            "Colorado River"
-          ],
-          1,
-          "The Rio Grande forms much of the border."
         ],
         [
           "Which country borders the Caspian Sea?",
@@ -14877,6 +14888,105 @@
           ],
           2,
           "The Amur River forms much of the China–Russia border."
+        ],
+        [
+          "Which imaginary line roughly follows 180° longitude and marks where the date changes?",
+          [
+            "Arctic Circle",
+            "Prime Meridian",
+            "Tropic of Cancer",
+            "International Date Line"
+          ],
+          3,
+          "Crossing it westward moves the date forward one day."
+        ],
+        [
+          "Which two South American countries are landlocked?",
+          [
+            "Bolivia and Ecuador",
+            "Guyana and Suriname",
+            "Paraguay and Uruguay",
+            "Bolivia and Paraguay"
+          ],
+          3,
+          "Bolivia and Paraguay are the only landlocked countries in South America."
+        ],
+        [
+          "Which small country lies in the Pyrenees between France and Spain?",
+          [
+            "Andorra",
+            "Monaco",
+            "Liechtenstein",
+            "San Marino"
+          ],
+          0,
+          "Andorra's capital, Andorra la Vella, is Europe's highest capital."
+        ],
+        [
+          "Which two countries share the island of Hispaniola?",
+          [
+            "Puerto Rico and the Bahamas",
+            "Cuba and Jamaica",
+            "Haiti and the Dominican Republic",
+            "Trinidad and Tobago"
+          ],
+          2,
+          "Haiti covers the western third of the island."
+        ],
+        [
+          "Which island is divided between Indonesia, Malaysia and Brunei?",
+          [
+            "New Guinea",
+            "Sulawesi",
+            "Sumatra",
+            "Borneo"
+          ],
+          3,
+          "Borneo is the third-largest island in the world."
+        ],
+        [
+          "Which country lies between Colombia and Peru on the Pacific coast?",
+          [
+            "Venezuela",
+            "Panama",
+            "Ecuador",
+            "Bolivia"
+          ],
+          2,
+          "Ecuador is named after the Equator, which crosses it."
+        ],
+        [
+          "Which microstate lies on the Mediterranean coast, surrounded on land by France?",
+          [
+            "San Marino",
+            "Andorra",
+            "Malta",
+            "Monaco"
+          ],
+          3,
+          "Monaco covers about 2 km²."
+        ],
+        [
+          "Which line of latitude marks the northern edge of the tropics?",
+          [
+            "Tropic of Capricorn",
+            "Equator",
+            "Arctic Circle",
+            "Tropic of Cancer"
+          ],
+          3,
+          "It lies at about 23.4° N."
+        ],
+        [
+          "Which canal connects the Mediterranean Sea to the Red Sea?",
+          [
+            "Kiel Canal",
+            "Panama Canal",
+            "Suez Canal",
+            "Corinth Canal"
+          ],
+          2,
+          "The Suez Canal opened in 1869."
         ]
       ],
       "Oceans": [
@@ -14947,28 +15057,6 @@
           "About 71%."
         ],
         [
-          "What is the largest ocean on Earth?",
-          [
-            "Indian",
-            "Pacific",
-            "Atlantic",
-            "Arctic"
-          ],
-          1,
-          "The Pacific covers more than a third of the Earth's surface."
-        ],
-        [
-          "Which is the smallest ocean?",
-          [
-            "Southern",
-            "Atlantic",
-            "Arctic",
-            "Indian"
-          ],
-          2,
-          "The Arctic Ocean is the smallest and shallowest."
-        ],
-        [
           "What is the saltiest of the major oceans?",
           [
             "Indian",
@@ -14989,17 +15077,6 @@
           ],
           2,
           "At nearly 11 km deep, it is the deepest known part of the ocean."
-        ],
-        [
-          "What is the name of the ocean current flowing along the eastern coast of North America?",
-          [
-            "Kuroshio Current",
-            "Gulf Stream",
-            "Benguela Current",
-            "Humboldt Current"
-          ],
-          1,
-          "The Gulf Stream carries warm water northeast across the Atlantic."
         ],
         [
           "What causes tides?",
