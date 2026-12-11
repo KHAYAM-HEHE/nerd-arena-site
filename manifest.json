@@ -3,10 +3,10 @@
     "short_name": "Nerd Arena",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#090C0A",
-    "theme_color": "#090C0A",
-    "description": "Train offline, compete in ranked 1v1 knowledge duels.",
-    "orientation": "portrait-primary",
+    "background_color": "#0b0a10",
+    "theme_color": "#0b0a10",
+    "description": "Live trivia duels in 31 topics. Climb ranked ladders, train daily, beat friends.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
